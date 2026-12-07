@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 @import "tailwindcss";
 
 /* Themes */
 @theme {
---font-BaiJmajuree: "Bai Jamjuree", sans-serif;
+
 /* color config */
 --color-strongCyan: hsl(171, 66%, 44%);
 --color-lightBlue: hsl(233, 100%, 69%);
@@ -11,22 +11,56 @@
 --color-grayishBlue: hsl(201, 11%, 66%);
 
 /* font config */
---font-Rokkitt: "Rokkitt" , monospace;
---font-Mulish: "Mulish" ,sans-serif;
+--font-Josefin: "Jonsefin Sans", sans-serif;
+--font-alata : "Alata", sans-serif;
 
 /* brackpoint config*/
 --breakpoint-sm: 480px;
 --breakpoint-md: 768px;
 --breakpoint-lg: 976px;
 --breakpoint-xl: 1440px;
+
+--tracking-widest: 0.3rem;
 }
 
 /* base */
 
 /* utilities */
 
-
 /* conponents */
+@layer components{
+  .image-group{
+    @apply relative overflow-hidden;
+  }
 
+  .grid-image {
+    @apply w-full md:group-hover:scale-110 duration-150;
+  }
 
+  .gradient-image-container{
+    @apply absolute left-0 right-0 top-0 bottom-0 bg-linear-to-b from-transparent  to-gray-900 group-hover:from-gray-50 group-hover:to-white group-hover:opacity-60;
+  }
+
+  .image-title {
+    @apply text-2xl absolute left-5 bottom-5 uppercase  font-light text-white max-w-md z-40 group-hover:scale-110 group-hover:text-black duration-150;
+  }
+
+  .btn{
+    @apply px-8 p-2 font-bold uppercase border-3 hover:bg-black hover:text-white tracking-widest font-alata cursor-pointer;
+
+  }
+}
 /* media quarys */
+
+  #hero{
+    background-image: url('images/desktop/image-hero.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  @media ( max-width: 576px){
+    #hero{
+      background-image: url('images/mobile/image-hero.jpg');
+    background-position: center;
+    }
+  }
