@@ -4,31 +4,43 @@
 /* Themes */
 @theme {
 
-/* color config */
---color-strongCyan: hsl(171, 66%, 44%);
---color-lightBlue: hsl(233, 100%, 69%);
---color-darkGrayishBlue: hsl(210, 10%, 33%);
---color-grayishBlue: hsl(201, 11%, 66%);
-
-/* font config */
---font-Josefin: "Jonsefin Sans", sans-serif;
---font-alata : "Alata", sans-serif;
-
 /* brackpoint config*/
 --breakpoint-sm: 480px;
 --breakpoint-md: 768px;
 --breakpoint-lg: 976px;
 --breakpoint-xl: 1440px;
 
+/* tracking  config*/
 --tracking-widest: 0.3rem;
 }
 
-/* base */
 
 /* utilities */
+@layer utilities{
+  .open{
+    .hamburger-bottom {
+      @apply rotate-45 translate-y-2 duration-500
+    }
+    .hamburger-top{
+      @apply -rotate-45 translate-y-2 duration-500
+    }
+
+    .hamburger-middle{
+      @apply hidden
+    }
+    @apply rotate-90
+  }
+}
 
 /* conponents */
 @layer components{
+
+  .nav-links {
+    @apply mx-2 group-hover:border-b group-hover:border-blue-50;
+  }
+  .mobile-nav-links{
+    @apply text-white hover:text-pink-500 uppercase;
+  }
   .image-group{
     @apply relative overflow-hidden;
   }
@@ -47,16 +59,21 @@
 
   .btn{
     @apply px-8 p-2 font-bold uppercase border-3 hover:bg-black hover:text-white tracking-widest font-alata cursor-pointer;
-
   }
-}
-/* media quarys */
 
-  #hero{
+  .hamburger-line{
+    @apply absolute w-6 h-0.5 top-0 left-0 bg-white rotate-0 transition-all duration-500
+  }
+  
+}
+#hero{
     background-image: url('images/desktop/image-hero.jpg');
     background-repeat: no-repeat;
     background-size: cover;
   }
+/* media quarys */
+
+  
 
   @media ( max-width: 576px){
     #hero{
@@ -64,3 +81,5 @@
     background-position: center;
     }
   }
+
+  /*  */

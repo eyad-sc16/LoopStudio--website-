@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script defer src="./script.js"></script>
   <link rel="stylesheet" href="./output.css">
   <title>LoopStudios</title>
 </head>
@@ -12,47 +13,77 @@
   <main>
     <!-- Hero section  -->
 
-    <section id="hero" class="">
+    <section id="hero" class="relative">
       <!-- Hero Container -->
       <div class="container max-w-6xl mx-auto px-6 py-12 ">
         <!-- Nav/ logo container -->
-        <nav class="flex justify-between items-center font-bold text-white">
+        <nav class="relative flex justify-between items-center font-bold text-white">
           <!-- logo -->
           <img src="./images/logo.svg" alt="">
           <!-- menue -->
           <div class="hidden h-10 font-alata md:flex capitalize gap-8 list-none">
             <li class="group">
-              <a href="">About</a>
-              <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              <a href="#">About</a>
+              <div class="nav-links"></div>
             </li>
             <li class="group">
-              <a href="">careers</a>
-              <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              <a href="#">careers</a>
+              <div class="nav-links"></div>
             </li>
             <li class="group">
-              <a href="">events</a>
-              <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              <a href="#">events</a>
+              <div class="nav-links"></div>
             </li>
             <li class="group">
-              <a href="">products</a>
-              <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              <a href="#">products</a>
+              <div class="nav-links"></div>
             </li>
             <li class="group">
-              <a href="">support</a>
-              <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              <a href="#">support</a>
+              <div class="nav-links"></div>
             </li>
           </div>
-          <!-- @todo - mobile menue -->
+          <!-- Hamburger button-->
+          <div class="md:hidden">
+            <button id="menu-btn" type="button"
+              class=" hambuger z-40 block  md:hidden focus:outline-none relative cursor-pointer w-6 h-6 transition-all duration-200 ">
+              <span class="hamburger-top hamburger-line"></span>
+              <span class="hamburger-middle hamburger-line translate-y-2"></span>
+              <span class="hamburger-bottom hamburger-line translate-y-4"></span>
+            </button>
+          </div>
         </nav>
         <!-- mobile menu -->
+        <div id="menu" class="absolute top-0 right-0 left-0 bottom-0 bg-black p-16 py-20 hidden">
+          <nav class="flex flex-col gap-7 font-Josefin">
+            <li>
+              <a class="mobile-nav-links" href="#">About</a>
 
+            </li>
+            <li>
+              <a class="mobile-nav-links" href="#">careers</a>
+
+            </li>
+            <li>
+              <a class="mobile-nav-links" href="#">events</a>
+
+            </li>
+            <li>
+              <a class="mobile-nav-links" href="#">products</a>
+
+            </li>
+            <li>
+              <a class="mobile-nav-links" href="#">support</a>
+
+            </li>
+          </nav>
+        </div>
         <div
-          class=" max-w-sm my-32 p-4 font-sans text-white text-4xl uppercase border-2 md:p-10 md:m-32 md:mx-0 md:text-6xl font-light md:max-w-lg">
+          class="max-w-sm my-32 p-4 font-sans text-white text-4xl uppercase border-2 md:p-10 md:m-32 md:mx-0 md:text-6xl font-light md:max-w-lg">
           Impressive Experiences That Deliver
         </div>
       </div>
     </section>
-
     <!-- feature sectoion -->
     <section id="feeature">
       <!-- feature container-->
@@ -225,24 +256,24 @@
           <nav class="flex justify-between items-center text-white">
             <div class="flex flex-col items-center font-alata capitalize gap-10 list-none md:flex-row">
               <li class="group">
-                <a href="">About</a>
-                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+                <a href="#">About</a>
+                <div class="nav-links"></div>
               </li>
               <li class="group">
-                <a href="">careers</a>
-                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+                <a href="#">careers</a>
+                <div class="nav-links"></div>
               </li>
               <li class="group">
-                <a href="">events</a>
-                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+                <a href="#">events</a>
+                <div class="nav-links"></div>
               </li>
               <li class="group">
-                <a href="">products</a>
-                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+                <a href="#">products</a>
+                <div class="nav-links"></div>
               </li>
               <li class="group">
-                <a href="">support</a>
-                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+                <a href="#">support</a>
+                <div class="nav-links"></div>
               </li>
             </div>
           </nav>
